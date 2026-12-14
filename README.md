@@ -1,136 +1,62 @@
-<h1 align="center">Olá, eu sou o Vinícios de Faria</h1>
+# Vinicios de Faria
 
-<p align="center">
-  Desenvolvedor em formação | Full Stack | Java, PHP & SQL
-</p>
+**Desenvolvedor Full Stack**
 
-<p align="center">
-  <a href="https://github.com/vfzim7380">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
+Estudante de Desenvolvimento de Sistemas, interessado em engenharia de software e desenvolvimento de aplicações web.
+
+Meu foco está na construção de soluções completas, integração entre frontend e backend, modelagem de bancos de dados e desenvolvimento de sistemas.
 
 ---
 
 ### Sobre mim
 
-Sou estudante e desenvolvedor em formação, atualmente no **3º ano do ensino médio**, com foco em **desenvolvimento de sistemas, backend e bancos de dados**.
+- Estudante de Desenvolvimento de Sistemas no SENAI.
+- Interesse em desenvolvimento Full Stack e arquitetura de software.
+- Experiência acadêmica no desenvolvimento de aplicações web.
+- Atualmente desenvolvendo o Nullwaves Systems.
 
-Tenho interesse em entender como os sistemas funcionam por trás das interfaces, principalmente a parte de **lógica de programação, APIs, autenticação, bancos de dados e organização de projetos**.
+### Tecnologias
 
-Venho desenvolvendo projetos práticos envolvendo sistemas de gerenciamento, cadastros, agendamentos e aplicações conectadas a bancos de dados.
+**Linguagens e backend**
 
----
 
-### Tecnologias e ferramentas
 
-<p align="left">
+\
 
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
 
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
+**Frontend**
 
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+\
 
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
 
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+**Banco de dados e ferramentas**
 
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
 
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+\
 
-</p>
-
-### Ferramentas
-
-<p align="left">
-
-  <img src="https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code"/>
-
-  <img src="https://img.shields.io/badge/MySQL%20Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL Workbench"/>
-
-  <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP"/>
-
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
-
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-
-</p>
-
----
-
-### O que estou estudando
-
-Atualmente estou ampliando meus conhecimentos em **desenvolvimento Full Stack**, com foco principalmente em:
-
-* Backend com PHP
-* Bancos de dados relacionais e SQL
-* MySQL e modelagem de bancos de dados
-* JavaScript e TypeScript
-* Node.js
-* Desenvolvimento de sistemas web
-* Autenticação e gerenciamento de usuários
-* Organização e arquitetura de projetos
-* UI/UX e prototipação com Figma
 
 ---
 
 ### Projetos
 
-Alguns dos tipos de projetos que venho desenvolvendo e estudando:
-
-**Sistema de Gestão Clínica**
-
-Projeto de sistema para centralizar informações de profissionais, pacientes, agendamentos, prontuários e gerenciamento financeiro.
-
-**Sistema de Gerenciamento de Jogos**
-
-Aplicação para cadastro e gerenciamento de jogos, utilizando autenticação de usuários, banco de dados e operações de cadastro e consulta.
-
-**Sistemas com PHP e MySQL**
-
-Projetos acadêmicos envolvendo formulários, CRUD, autenticação, sessões, relacionamentos entre tabelas e integração com banco de dados.
-
-**Projetos de Banco de Dados**
-
-Modelagem conceitual e lógica, criação de tabelas, relacionamentos, chaves primárias e estrangeiras e consultas SQL.
+| Projeto                                                                  | Descrição                                                      | Tecnologias            |
+| :----------------------------------------------------------------------- | :------------------------------------------------------------- | :--------------------- |
+| [Nullwaves Systems](https://github.com/H-Augusto/Intelligent-management) | Sistema de gestão para clínicas e profissionais de psicologia. | PHP, MySQL, JavaScript |
 
 ---
 
-### Áreas de interesse
+### Estatísticas
 
-* Backend
-* Desenvolvimento Full Stack
-* Banco de Dados
-* Desenvolvimento Web
-* Arquitetura de Sistemas
-* UI/UX
-* Automação
-* Tecnologia e desenvolvimento de aplicações
-
----
-
-### Objetivo
-
-Continuar evoluindo como desenvolvedor, aprofundando meus conhecimentos em **backend, bancos de dados e desenvolvimento Full Stack**, enquanto construo projetos cada vez mais completos e aplico na prática os conceitos que estou aprendendo.
+\<div align="center">   \<img height="150" src="[https://github-readme-stats.vercel.app/api?username=vfzim7380&show_icons=true&hide_border=true&bg_color=0D1117&title_color=9B8AFF&icon_color=9B8AFF&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=vfzim7380\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=9B8AFF\&icon_color=9B8AFF\&text_color=C9D1D9)"/>   \<img height="150" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=vfzim7380&layout=compact&hide_border=true&bg_color=0D1117&title_color=9B8AFF&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=vfzim7380\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=9B8AFF\&text_color=C9D1D9)"/> \</div>
 
 ---
 
 ### Contato
 
-<p align="left">
-
-  <a href="https://github.com/vfzim7380" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-
-</p>
+[LinkedIn](https://www.linkedin.com/in/vinicios-de-faria-567474427/) · [GitHub](https://github.com/vfzim7380)
 
 ---
 
-<p align="center">
-  <i>Aprendendo, construindo e evoluindo um projeto de cada vez.</i>
-</p>
+\<p align="center">
+&#x20; \<sub>Desenvolvimento contínuo e aprendizado constante.\</sub>
+\</p>
