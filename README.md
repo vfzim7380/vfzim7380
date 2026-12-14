@@ -13,7 +13,6 @@ Meu foco está na construção de soluções completas, integração entre front
 - Estudante de Desenvolvimento de Sistemas no SENAI.
 - Interesse em desenvolvimento Full Stack e arquitetura de software.
 - Experiência acadêmica no desenvolvimento de aplicações web.
-- Atualmente desenvolvendo o Nullwaves Systems.
 
 ### Tecnologias
 
@@ -22,7 +21,6 @@ Meu foco está na construção de soluções completas, integração entre front
 ![PHP](https://img.shields.io/badge/PHP-18181B?style=flat-square&logo=php&logoColor=9B8AFF)
 ![Java](https://img.shields.io/badge/Java-18181B?style=flat-square&logo=openjdk&logoColor=ED8B00)
 ![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![Node.js](https://img.shields.io/badge/Node.js-18181B?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
 
 **Frontend**
 
